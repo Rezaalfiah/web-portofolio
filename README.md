@@ -49,11 +49,6 @@ Web-Portofolio/
 
 Clone or download this repository, open a terminal in the project directory, and start a simple local server:
 
-```bash
-python -m http.server 8000
-```
-
-Then open [http://localhost:8000](http://localhost:8000) in a browser.
 
 Because this is a static website, it can also be hosted directly through services such as GitHub Pages, Netlify, or Vercel.
 
