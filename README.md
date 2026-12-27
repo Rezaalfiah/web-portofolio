@@ -16,11 +16,13 @@ Open `index.html` in a browser. The site uses HTML, CSS and JavaScript with no i
 
 To test over HTTP, serve a folder containing only `index.html`, `style.css`, `script.js` and `assets/`. From that folder run:
 
+<<<<<<< HEAD
+
 ```bash
 python -m http.server 8000 --bind 127.0.0.1
 ```
 
-Visit [localhost:8000](http://127.0.0.1:8000). The same public files can be deployed on GitHub Pages.
+# Visit [localhost:8000](http://127.0.0.1:8000). The same public files can be deployed on GitHub Pages.
 
 ## Maintain the site
 
